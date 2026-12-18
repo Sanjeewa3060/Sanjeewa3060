@@ -8,9 +8,15 @@
 
 ## About me
 
-I’m **Nagendran Sanjeevan**, a software developer from Sri Lanka. I build React and TypeScript applications backed by Python APIs. I’m currently developing an optical character recognition (OCR) service that extracts expense details from receipts in Tamil, Sinhala, and English.
+I’m **Nagendran Sanjeevan**, a software developer from Hatton, Sri Lanka. I use React and TypeScript to build web applications, and Python to serve computer vision models through APIs.
 
-I work as a **Product Strategy & Development Intern at Techloom.ai** while completing the final year of my **BICT (Hons) degree at the University of Vavuniya**.
+I’m in my final year of the **BICT (Hons)** programme at the **University of Vavuniya**. My current project, [KAIONEX OCR Engine](https://github.com/Sanjeewa3060/kaionex-ocr-engine), focuses on extracting expense details from receipts and bus tickets in Tamil, Sinhala, and English.
+
+## Experience
+
+**Product Strategy & Development Intern** · Techloom.ai · October 2026 – Present
+
+I test and debug workflows across the KAIONEX finance, employee management, and point-of-sale applications. I also review how the team handles sign-in, user permissions, and database backups.
 
 ## Selected projects
 
@@ -22,16 +28,23 @@ I work as a **Product Strategy & Development Intern at Techloom.ai** while compl
 </p>
 
 <details>
-<summary><strong>Explore the code behind these projects</strong></summary>
+<summary><strong>Explore the source code</strong></summary>
 
-- **KAIONEX OCR Engine** · If a phone retries an upload with the same request key and a different document, the API flags the conflict. [API entry point](https://github.com/Sanjeewa3060/kaionex-ocr-engine/blob/main/app/main.py) · [Smoke test](https://github.com/Sanjeewa3060/kaionex-ocr-engine/blob/main/scripts/run_local_smoke_test.py)
-- **University Event Portal** · The booking check prevents overlapping reservations while allowing one event to start as another ends. [Booking logic](https://github.com/Sanjeewa3060/university-event-approval-system/blob/main/backend/routes/venueRoutes.js)
-- **LeafGuard AI** · The classifier returns probabilities for early blight, late blight, and healthy leaves. [Prediction endpoint](https://github.com/Sanjeewa3060/Potato-Disease-Classification/blob/main/potato-disease-classification-main/api/main.py)
-- **VitalAI** · The training script generates synthetic records so developers can try the Random Forest model without patient data. [Training script](https://github.com/Sanjeewa3060/VitalAI/blob/main/train_model.py)
+| Project | What to look for |
+| --- | --- |
+| [KAIONEX OCR Engine](https://github.com/Sanjeewa3060/kaionex-ocr-engine/blob/main/app/api/routes/ocr.py) | Separate API endpoints for receipts, tickets, and handwritten documents. [See the smoke test](https://github.com/Sanjeewa3060/kaionex-ocr-engine/blob/main/scripts/run_local_smoke_test.py). |
+| [University Event Portal](https://github.com/Sanjeewa3060/university-event-approval-system/blob/main/backend/routes/venueRoutes.js) | The booking check blocks overlapping reservations and allows back-to-back events. |
+| [LeafGuard AI](https://github.com/Sanjeewa3060/Potato-Disease-Classification/blob/main/potato-disease-classification-main/api/main.py) | The prediction endpoint returns probabilities for early blight, late blight, and healthy leaves. |
+| [VitalAI](https://github.com/Sanjeewa3060/VitalAI/blob/main/train_model.py) | The training script generates synthetic records for a Random Forest classifier. |
 
-The ticket below illustrates the OCR workflow with a fictional fare.
+</details>
 
-![Example of a Hatton to Kandy bus ticket converted into a transport expense](./receipt-demo.svg)
+<details>
+<summary><strong>See how a bus ticket becomes an expense record</strong></summary>
+
+![Illustration of a Hatton to Kandy ticket converted into a transport expense of LKR 250](./receipt-demo.svg)
+
+*This animation illustrates the intended workflow using a fictional fare.*
 
 </details>
 
@@ -60,11 +73,7 @@ The ticket below illustrates the OCR workflow with a fictional fare.
 
 </details>
 
-## Experience & leadership
-
-**Techloom.ai** · Product Strategy & Development Intern · October 2026 – Present
-
-I test and debug KAIONEX workflows across finance, employee management, and point of sale. I also review sign-in flows, access permissions, and database backups.
+## Community leadership
 
 | Community | Leadership role |
 | --- | --- |
@@ -75,7 +84,4 @@ I test and debug KAIONEX workflows across finance, employee management, and poin
 
 ---
 
-<p align="center">
-  <strong>Interested in building multilingual software together?</strong><br>
-  <a href="https://www.linkedin.com/in/nagendran-sanjeevan-1a910426a/">Connect on LinkedIn</a> · <a href="https://medium.com/@nagendransanjeewa3060">Read my articles on Medium</a>
-</p>
+I’m open to software engineering opportunities and collaborations on multilingual document processing. [Connect with me on LinkedIn](https://www.linkedin.com/in/nagendran-sanjeevan-1a910426a/).
