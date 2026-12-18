@@ -10,6 +10,8 @@ I’m **Nagendran Sanjeevan**, a software developer from Hatton, Sri Lanka. I bu
 
 I’m a **Product Strategy & Development Intern at Techloom.ai** and a final-year **BICT (Hons)** student at the **University of Vavuniya**.
 
+**Core stack** · Python, TypeScript, React, FastAPI, PostgreSQL, PyTorch
+
 ## Current work
 
 At Techloom.ai, I test and debug workflows across the KAIONEX finance, employee management, and point-of-sale applications. I also review sign-in flows, role-based permissions, and database backups.
@@ -51,20 +53,28 @@ An educational health tracker that combines a weekly planner with a Random Fores
 
 `Flask` `scikit-learn` `SQLite` · [Training script](https://github.com/Sanjeewa3060/VitalAI/blob/main/train_model.py)
 
-## Technical skills
+## Technologies and tools
 
-**Core stack** · Python, TypeScript, React, FastAPI, PostgreSQL, PyTorch
+<p align="center">
+  <img src="./assets/languages.svg" width="368" alt="Languages — Python, TypeScript, JavaScript, Java, C++, C#">
+  <img src="./assets/web-mobile.svg" width="368" alt="Web &amp; mobile — React, HTML5, CSS3, Tailwind CSS, Vite, Flutter">
+  <img src="./assets/backend.svg" width="368" alt="Backend &amp; APIs — FastAPI, Flask, Django, Node.js, Express, Sequelize">
+  <img src="./assets/data.svg" width="368" alt="Data &amp; storage — PostgreSQL, MySQL, SQLite, Supabase, NumPy, pandas">
+  <img src="./assets/ml.svg" width="368" alt="Machine learning &amp; vision — PyTorch, TensorFlow, scikit-learn, OpenCV, ONNX, Hugging Face">
+  <img src="./assets/tools.svg" width="368" alt="Tools &amp; deployment — Git, GitHub, Docker, pytest, VS Code, Figma">
+</p>
 
 <details>
-<summary>Additional languages, frameworks, and tools</summary>
+<summary>View the full stack as text</summary>
 
 | Area | Technologies |
 | --- | --- |
-| Languages | JavaScript, SQL, Java, C++, C# |
-| Web and mobile | React Native, Flutter, HTML, CSS, Tailwind CSS |
-| Backend and data | Node.js, Flask, Django, MySQL, SQLite, Supabase |
-| Machine learning | TensorFlow, scikit-learn |
-| Development | Git, GitHub, Docker, pytest, VS Code, Figma |
+| Languages | Python, TypeScript, JavaScript, Java, C++, C#, SQL |
+| Web and mobile | React, React Native, HTML5, CSS3, Tailwind CSS, Vite, Flutter |
+| Backend and APIs | FastAPI, Flask, Django, Node.js, Express, Sequelize |
+| Databases and data processing | PostgreSQL, MySQL, SQLite, Supabase, NumPy, pandas |
+| Machine learning and vision | PyTorch, TensorFlow, scikit-learn, OpenCV, ONNX, Hugging Face Transformers, PaddleOCR |
+| Development and deployment | Git, GitHub, Docker, pytest, VS Code, Figma, Vercel |
 
 </details>
 
