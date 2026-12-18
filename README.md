@@ -1,66 +1,95 @@
-![Nagendran Sanjeevan — Machine Learning and Software Engineering, Sri Lanka](./highlands.svg)
+![Nagendran Sanjeevan — Machine Learning and Software Engineering in Sri Lanka](./highlands.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nagendran-sanjeevan-1a910426a/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="https://medium.com/@nagendransanjeewa3060"><strong>My blog on Medium</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Sanjeewa3060?tab=repositories"><strong>Repositories</strong></a>
+  <a href="https://medium.com/@nagendransanjeewa3060"><strong>Medium</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Sanjeewa3060?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Sanjeewa3060?tab=achievements"><strong>Achievements</strong></a>
 </p>
 
-I’m **Nagendran Sanjeevan**, a final-year BICT (Hons) undergraduate at the **University of Vavuniya** in Sri Lanka and a **Product Strategy & Development Intern at Techloom.ai**.
+## Hi, I’m Sanjeevan 👋
 
-I build web applications and study computer vision. Right now, I’m working on two challenges in image recognition — reading faded bus tickets and handwritten Tamil receipts, and classifying retinal images when some disease grades are rare.
+I’m a final-year **BICT (Hons) undergraduate at the University of Vavuniya** in Sri Lanka and a **Product Strategy & Development Intern at Techloom.ai**. I work on computer vision, Python APIs, and full-stack applications.
 
-## What I’m building
+My current project starts with a bus ticket. The print may be faded, the totals hard to find, and a handwritten note might be in Tamil. I’m building an OCR service to turn documents like these into expense records. I’m particularly interested in how an app should handle an amount it can’t read confidently.
 
-### KAIONEX OCR Engine
-I’m working on a receipt scanner for expense tracking. My first targets are printed bus tickets and handwritten Tamil receipts. On the API side, I’ve added a check that rejects a retry if it reuses the same request key with different data.
+## Featured projects
+
+### [KAIONEX OCR Engine](https://github.com/Sanjeewa3060/kaionex-ocr-engine)
+
+A document processing API for Sri Lankan receipts and tickets. I’m working toward support for Tamil, Sinhala, and English. To make retries safer, I added a check that rejects a request when the same key is reused with different data.
 
 `Python` `FastAPI` `Supabase` `pytest`
 
-### Diabetic retinopathy classification
-I’m exploring how a Swin Transformer classifies retinal images across five severity grades. I’m testing local contrast enhancement with CLAHE and investigating whether oversampling with SMOTE improves performance on less common grades.
+### [Potato Disease Classification](https://github.com/Sanjeewa3060/Potato-Disease-Classification)
 
-`Python` `PyTorch` `Swin Transformer`
+A computer vision project that classifies potato leaf images as healthy, early blight, or late blight. It connects model training to a prediction API and a web interface for uploading images.
 
-### UniWallet
-I’m designing a finance app around a question students face every week — how much can I spend before the end of the month? The design brings income, expenses, and monthly budgets into one view.
+`TensorFlow` `FastAPI` `React`
 
-`React` `TypeScript` `FastAPI` `PostgreSQL`
+### [University Event Approval & Venue Management](https://github.com/Sanjeewa3060/university-event-approval-system)
 
-### SmartFoodie
-I’m exploring a mobile app that identifies a dish from a photo and suggests recipes. The prototype design pairs a Flutter interface with a Python service that uses CLIP to match images to food descriptions.
+A portal for registered clubs at the University of Vavuniya. Clubs can submit event proposals and reserve venues separately. The system checks club eligibility and routes requests to the appropriate reviewers.
 
-`Flutter` `Python` `FastAPI` `CLIP`
+`Web development` `Access control` `Approval workflows`
 
-## Research
+### [VitalAI](https://github.com/Sanjeewa3060/VitalAI)
 
-At **ICT INSPIRE 2026**, my research interests came together in two projects on early warning and disaster exposure in Sri Lanka.
+An educational health tracking prototype that combines a local Random Forest classifier with rule-based weekly plans. I used synthetic data to explore the prediction workflow.
 
-- **Floods and landslides** — I proposed a framework that combines rainfall, terrain, and satellite data to map where people in the Central Province may be exposed to both hazards.
-- **Human–elephant conflict** — I co-authored a study on combining historical incidents, geographic data, and detections to forecast risk for individual settlements.
-
-## Engineering at Techloom.ai
-
-I work on the KAIONEX suite across finance, point of sale, and employee management. My work includes testing user flows, debugging interface issues, and reviewing how authentication, access controls, and backups work across modules.
+`Python` `Flask` `Random Forest`
 
 <details>
-<summary><strong>Languages, frameworks, and tools</strong></summary>
+<summary><strong>Two ideas I’m developing</strong></summary>
 
-- **Languages** — Python, TypeScript, JavaScript, Java, C++, C#, SQL
-- **Machine learning** — PyTorch, TensorFlow, scikit-learn
-- **Web and mobile** — React, Tailwind CSS, Flutter, HTML, CSS
-- **APIs and data** — FastAPI, Flask, Django, PostgreSQL, MySQL, Supabase
-- **Development and design** — Git, GitHub, Docker, VS Code, Figma
+- **UniWallet** — A student budgeting app designed around one question. How much can I spend this week and still cover my expenses for the rest of the month?
+- **SmartFoodie** — A mobile app concept that uses CLIP to match a food photo with a dish description and suggest recipes.
 
 </details>
 
+## Research
+
+**Diabetic retinopathy classification** · In progress
+
+I’m studying how a Swin Transformer distinguishes five grades of diabetic retinopathy in retinal photographs. I’m exploring whether local contrast enhancement with CLAHE and oversampling with SMOTE help the model recognize less common grades.
+
+**ICT INSPIRE 2026** · University of Vavuniya
+
+- **Flood and landslide exposure** — I presented a proposed framework for mapping areas in Sri Lanka’s Central Province exposed to both hazards. It combines rainfall records, terrain data, and satellite imagery.
+- **Human–elephant conflict** — I co-authored a study on using historical incidents, geographic data, and detections to forecast risk for individual settlements.
+- **Kubernetes failure prediction** — Our team explored how alert thresholds should change when the workload running on a cluster changes.
+
+## Technical skills
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,fastapi,postgres,pytorch,tensorflow,git,docker&amp;perline=5" width="280" alt="Python, TypeScript, JavaScript, React, FastAPI, PostgreSQL, PyTorch, TensorFlow, Git and Docker">
+</p>
+
+| Area | Languages and tools |
+| --- | --- |
+| Programming | Python, TypeScript, JavaScript, SQL, Java, C++, C# |
+| Machine learning | PyTorch, TensorFlow, scikit-learn |
+| Web and mobile | React, Flutter, Tailwind CSS, HTML, CSS |
+| APIs and databases | FastAPI, Flask, Django, PostgreSQL, MySQL, Supabase |
+| Development and design | Git, GitHub, Docker, VS Code, Figma |
+
+## Experience
+
+**Techloom.ai** · Product Strategy & Development Intern · October 2026 – present
+
+I work across the finance, employee management, and point-of-sale modules of KAIONEX. My responsibilities include testing user journeys, debugging interface issues, and documenting how authentication, access controls, and backups work across modules. I also contribute to team knowledge-sharing sessions on topics such as role-based access control.
+
 ## Community leadership
 
-- **Chairperson** · Mozilla Campus Club, University of Vavuniya
-- **Vice Chair** · IEEE Computer Society, University of Vavuniya
-- **Vice President** · ZeroPlastic Vavuniya Community
-- **Event Coordinator** · TechMeetup, University of Vavuniya
+| Role | Organization |
+| --- | --- |
+| Chairperson | Mozilla Campus Club, University of Vavuniya |
+| Vice Chair | IEEE Computer Society, University of Vavuniya |
+| Vice President | ZeroPlastic Vavuniya Community |
+| Event Coordinator | TechMeetup, University of Vavuniya |
 
----
+## Let’s connect
 
-Working on Tamil OCR or computer vision in Sri Lanka? I’d love to compare notes on datasets and evaluation. [Message me on LinkedIn](https://www.linkedin.com/in/nagendran-sanjeevan-1a910426a/).
+If you work with Tamil handwriting or multilingual receipts, I’d love to hear how you test recognition accuracy on difficult images. [Message me on LinkedIn](https://www.linkedin.com/in/nagendran-sanjeevan-1a910426a/) or [read my writing on Medium](https://medium.com/@nagendransanjeewa3060).
+
+[Browse my projects](https://github.com/Sanjeewa3060?tab=repositories) · [View my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3ASanjeewa3060+is%3Amerged)
