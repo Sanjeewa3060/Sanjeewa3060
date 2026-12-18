@@ -6,16 +6,11 @@
   <a href="https://github.com/Sanjeewa3060?tab=repositories"><img src="./assets/repos.svg" height="42" alt="Repositories"></a>
 </p>
 
-<h2 align="center">Hi, I’m Sanjeevan 👋</h2>
+## About me
 
-<p align="center">
-  I build web apps with <strong>React</strong> and <strong>Python</strong>. My current focus is helping people in Sri Lanka turn receipts in Tamil, Sinhala, and English into expense records.
-</p>
+I’m **Nagendran Sanjeevan**, a software developer from Sri Lanka. I build React and TypeScript applications backed by Python APIs. I’m currently developing an optical character recognition (OCR) service that extracts expense details from receipts in Tamil, Sinhala, and English.
 
-<p align="center">
-  <strong>Product Strategy &amp; Development Intern</strong> · Techloom.ai<br>
-  <strong>Final-year BICT (Hons) student</strong> · University of Vavuniya
-</p>
+I work as a **Product Strategy & Development Intern at Techloom.ai** while completing the final year of my **BICT (Hons) degree at the University of Vavuniya**.
 
 ## Selected projects
 
